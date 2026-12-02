@@ -169,7 +169,7 @@ function loadLevel(i) {
   queue = def.balls.split(''); ball = null; extra = []; aiming = null; score = 0; used = 0; abilityUsed = false; endTimer = 0;
   t0 = performance.now(); lastShot = 0; state = 'play';
   $('menu').hidden = true; $('result').hidden = true; $('hud').hidden = false;
-  hud(); hint(i === 0 ? 'Topu geri çek, nişan al ve bırak' : `Bölüm ${i + 1}`);
+  hud(); hint(innerHeight > innerWidth ? 'Telefonu yan çevirirsen oyun büyür 📱↻' : i === 0 ? 'Topu geri çek, nişan al ve bırak' : `Bölüm ${i + 1}`);
 }
 
 /* ===================== Çarpışma ve hasar ===================== */
